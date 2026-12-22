@@ -1,0 +1,17 @@
+case_id,year,crop,width_cm,length_cm,coefficient,median_leaves,row_spacing_cm,plant_spacing_cm,LAI_stored,LAI_reconstructed,linkage
+Z01,2022,Maize,1.2,10,0.75,3,70,16,0,0.0241071428571,photo_crop_date
+Z02,2022,Maize,1,10,0.75,3,70,16,0,0.0200892857143,point_crop_date
+Z03,2023,Cotton,4.5,2,0.75,2,90,6.0,0,0.025,point_crop_date
+Z04,2023,Cotton,4,2,0.75,2,90,6.0,0,0.0222222222222,point_crop_meter_date
+Z05,2023,Cotton,2,1,0.75,2,92,6.0,0,0.0054347826087,point_crop_date
+Z06,2023,Cotton,4,2,0.75,2,95,6.0,0,0.0210526315789,point_crop_date
+Z07,2023,Cotton,4,2,0.75,2,95,5.0,0,0.0252631578947,point_crop_date
+Z08,2023,Cotton,4,2,0.75,2,95,6.0,0,0.0210526315789,point_crop_date
+Z09,2023,Cotton,4,2,0.75,3,95,6.0,0,0.0315789473684,point_crop_date
+Z10,2023,Cotton,4,2,0.75,3,95,6.0,0,0.0315789473684,point_crop_date
+Z11,2023,Maize,1.7,12,0.75,3,75,16.0,0,0.03825,point_crop_date
+Z12,2023,Maize,2.2,12,0.75,3,75,16.0,0,0.0495,point_crop_date
+Z13,2023,Maize,1.5,12,0.75,3,75,15.0,0,0.036,point_crop_date
+Z14,2023,Maize,1.8,12,0.75,3,75,16.0,0,0.0405,point_crop_date
+Z15,2023,Maize,2,9,0.75,3,75,16.0,0,0.03375,point_crop_date
+Z16,2023,Sunflower,3,8,0.75,3,75,17.0,0,0.0423529411765,point_crop_date
